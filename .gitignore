@@ -10,3 +10,6 @@ __pycache__/
 .venv/
 venv/
 env/
+
+# Pretrained model weights
+models/*.pt
