@@ -13,3 +13,6 @@ env/
 
 # Pretrained model weights
 models/*.pt
+
+# Ignore raw video files
+data/raw/*.mp4
