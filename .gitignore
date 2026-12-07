@@ -16,3 +16,7 @@ models/*.pt
 
 # Ignore raw video files
 data/raw/*.mp4
+
+# Ignore generated output files
+outputs/*
+!outputs/.gitkeep
